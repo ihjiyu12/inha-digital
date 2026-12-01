@@ -1,0 +1,6 @@
+{
+  "name": "InhaTC Market",
+  "description": "오직 인하공전 학우들만의 안전한 캠퍼스 중고거래 마켓",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
